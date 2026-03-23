@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/add">Add Product</a>
+            <a href="/view">View Products</a>
+        </div>
+    </nav>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <h1>Fresh Groceries, Effortless Management</h1>
+            <p>Your all-in-one solution for tracking inventory, managing stock, and growing your grocery business.</p>
+            
+            <div class="cta-buttons">
+                <a href="/add" class="btn btn-primary">Add New Product</a>
+                <a href="/view" class="btn btn-secondary">View Inventory</a>
+            </div>
+        </div>
+    </main>
+
+    <section id="about" class="content-section">
+        <h2>About Our Store</h2>
+        <p>We provide the freshest organic produce and household essentials. Founded in 2024, our mission is to make grocery management seamless for local vendors and customers alike. Quality and freshness are our top priorities.</p>
+    </section>
+
+    <section id="reviews" class="content-section" style="background-color: white; max-width: 100%;">
+        <div style="max-width: 1100px; margin: 0 auto;">
+            <h2>What Our Customers Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p>"The best grocery app I've used. Super simple to track my inventory!"</p>
+                    <h4>- Rajesh Kumar</h4>
+                </div>
+                <div class="review-card">
+                    <p>"Fresh products and always updated. Highly recommend this store."</p>
+                    <h4>- Priya Sharma</h4>
+                </div>
+                <div class="review-card">
+                    <p>"The UI is so clean and easy to navigate. 5 stars!"</p>
+                    <h4>- Amit Singh</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 40px; color: #64748b;">
+        <p>&copy; 2026 Grocery Management System. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

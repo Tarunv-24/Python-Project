@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory - Grocery System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body style="background-color: #f8fafc;">
+
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/add">Add Product</a>
+            <a href="/view">View Products</a>
+        </div>
+    </nav>
+
+    <div class="content-section">
+        <h2>Available Products</h2>
+        
+        <div class="reviews-grid">
+            {% for product in products %}
+            <div class="review-card" style="text-align: left;">
+                <h3 style="color: #1e293b; margin-bottom: 10px;">{{ product.name }}</h3>
+                <p><strong>Price:</strong> ₹{{ product.price }}</p>
+                <p><strong>Quantity:</strong> {{ product.quantity }}</p>
+
+                <div style="margin-top: 20px; display: flex; gap: 10px;">
+                    <a href="/update/{{ product._id }}" class="btn btn-primary" style="padding: 8px 15px; font-size: 0.9rem;">Edit</a>
+                    <a href="/delete/{{ product._id }}" class="btn btn-secondary" style="padding: 8px 15px; font-size: 0.9rem; border-color: #ef4444; color: #ef4444;">Delete</a>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+</body>
+</html>
